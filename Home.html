@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cờ Tướng - Trò chơi trí tuệ</title>
+    <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CỜ TƯỚNG</h1>
+            <p class="subtitle">Trò chơi trí tuệ nghìn năm văn hiến</p>
+        </header>
+        
+        <div class="game-area">
+            <div class="board-container">
+                <div class="chess-board" id="chess-board">
+                    <!-- Các đường kẻ và điểm giao nhau sẽ được tạo bằng JavaScript -->
+                    
+                    <!-- Sông -->
+                    <div class="river">SÔNG</div>
+                    
+                    <!-- Cung điện đỏ -->
+                    <div class="palace palace-red">
+                        <div class="palace-diagonal diagonal-1"></div>
+                        <div class="palace-diagonal diagonal-2"></div>
+                        <div class="palace-diagonal diagonal-3"></div>
+                        <div class="palace-diagonal diagonal-4"></div>
+                    </div>
+                    
+                    <!-- Cung điện đen -->
+                    <div class="palace palace-black">
+                        <div class="palace-diagonal diagonal-1"></div>
+                        <div class="palace-diagonal diagonal-2"></div>
+                        <div class="palace-diagonal diagonal-3"></div>
+                        <div class="palace-diagonal diagonal-4"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-panel">
+                <div class="player-turn red-turn">
+                    Lượt đi: <span class="player-name">BÊN ĐỎ</span>
+                </div>
+                
+                <div class="captured-pieces">
+                    <div class="captured-title">Quân cờ đã bắt:</div>
+                    <div class="captured-list" id="captured-red">
+                        <div class="captured-title" style="font-size: 0.9rem; color: #ff9999;">Đỏ bắt được:</div>
+                        <!-- Các quân cờ bị bắt sẽ hiển thị ở đây -->
+                    </div>
+                    <div class="captured-list" id="captured-black" style="margin-top: 10px;">
+                        <div class="captured-title" style="font-size: 0.9rem; color: #cccccc;">Đen bắt được:</div>
+                        <!-- Các quân cờ bị bắt sẽ hiển thị ở đây -->
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="new-game">Ván mới</button>
+                    <button id="undo">Đi lại</button>
+                    <button id="hint">Gợi ý</button>
+                    <button id="settings">Cài đặt</button>
+                </div>
+                
+                <div class="history">
+                    <div class="history-title">Lịch sử nước đi:</div>
+                    <ul class="history-list" id="history-list">
+                        <li class="history-item">Bắt đầu ván cờ</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Trò chơi Cờ Tướng - Phát triển bởi Minh Nhật</p>
+        </footer>
+    </div>
+
+    <script src="Home.js"></script>
+
+</body>
+</html>
